@@ -7,4 +7,5 @@ build
 test/test-grading-notebook.ipynb
 test/tests
 .coverage
-.vscode
+config.bat
+node_modules
