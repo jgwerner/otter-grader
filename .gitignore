@@ -7,7 +7,6 @@ build
 test/test-grading-notebook.ipynb
 test/tests
 .coverage
-.vscode
 test/output
 .sos
 docs/_build
@@ -16,3 +15,5 @@ docs/_build
 .ionide
 gs-testing-stuff
 .mypy.cache
+config.bat
+node_modules
