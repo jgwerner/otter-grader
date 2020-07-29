@@ -2,6 +2,8 @@
 In-container grading interface for Otter Grader
 """
 
+import utils.transport
+import utils.session
 import argparse
 import os
 import re
